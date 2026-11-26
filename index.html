@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10110f">
+<title>Two Signatures — Demo Cocktail Showcase</title>
+<style>
+:root{--bg:#10110f;--panel:#191b17;--gold:#c9a66b;--cream:#f3eee4;--muted:#b8b1a5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif}
+.hero{min-height:42vh;display:grid;place-items:center;text-align:center;padding:54px 20px 34px;background:radial-gradient(ellipse at 50% 0%,#343024 0%,#171812 48%,#10110f 80%)}
+.kicker{font:11px Arial,sans-serif;letter-spacing:.28em;color:var(--gold);text-transform:uppercase}
+h1{font-size:clamp(38px,9vw,76px);font-weight:400;letter-spacing:.06em;margin:16px 0 10px}
+.subtitle{font:12px Arial,sans-serif;letter-spacing:.2em;color:var(--muted)}
+main{width:min(900px,100%);margin:auto;padding:10px 20px 70px}
+.drink{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:42px 0;border-bottom:1px solid #39382f}
+.drink:nth-child(2){direction:rtl}.drink:nth-child(2)>*{direction:ltr}
+.photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px;filter:saturate(.82)}
+.number{font:11px Arial,sans-serif;letter-spacing:.25em;color:var(--gold)}
+h2{font-size:clamp(29px,5vw,45px);font-weight:400;line-height:1.05;margin:14px 0}
+.desc{color:var(--muted);font:14px/1.8 Arial,sans-serif}
+.ingredients{margin-top:22px;color:var(--gold);font:10px/1.8 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+footer{text-align:center;padding:34px 20px 55px;color:var(--muted);font:10px Arial,sans-serif;letter-spacing:.22em}
+@media(max-width:620px){.drink,.drink:nth-child(2){grid-template-columns:1fr;direction:ltr;gap:18px;padding:28px 0}.photo{aspect-ratio:16/10}.hero{min-height:34vh}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <div class="kicker">A study in craft &amp; character</div>
+    <h1>TWO<br>SIGNATURES</h1>
+    <div class="subtitle">A BEER COCKTAIL SHOWCASE · DEMO EDITION</div>
+  </div>
+</header>
+<main>
+  <section class="drink">
+    <img class="photo" src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=1100&q=85" alt="Refreshing cocktail in a glass">
+    <div>
+      <div class="number">SIGNATURE Nº 01</div>
+      <h2>Golden Hour</h2>
+      <p class="desc">A bright, refreshing beer cocktail with a gentle citrus lift, a touch of sweetness and a crisp finish. A playful first sip inspired by the last light of the day.</p>
+      <div class="ingredients">Lager · Lime · Ginger · Honey<br>Garnish: Lime wheel &amp; fresh mint</div>
+    </div>
+  </section>
+  <section class="drink">
+    <img class="photo" src="https://images.unsplash.com/photo-1536935338788846bb9981813?auto=format&fit=crop&w=1100&q=85" alt="Craft cocktail served in glassware">
+    <div>
+      <div class="number">SIGNATURE Nº 02</div>
+      <h2>Midnight Bloom</h2>
+      <p class="desc">A deeper, aromatic expression balancing a malty beer backbone with tropical fruit and a delicate herbal edge. Designed for a slow, memorable finish.</p>
+      <div class="ingredients">Wheat beer · Passion fruit · Lime · Basil<br>Garnish: Basil crown</div>
+    </div>
+  </section>
+</main>
+<footer>DEMO CONTENT · SAMPLE DRINKS &amp; IMAGERY</footer>
+</body>
+</html>
